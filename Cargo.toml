@@ -1,0 +1,21 @@
+[workspace]
+members = [
+    "01-tail-at-scale",
+    "02-lamport-clocks",
+    "03-raft",
+    "04-dynamo",
+    "05-google-file-system",
+    "06-mapreduce",
+    "07-spanner",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+publish = false
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = "warn"
