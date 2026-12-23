@@ -25,11 +25,6 @@ cargo test --workspace
 cargo run -p tail-at-scale
 ```
 
-## Weekly rhythm
-
-- **Monday:** first pass through the paper
-- **Wednesday:** deep read
-- **Saturday:** two-hour build
 - **Sunday:** review and explain the idea in my own words
 
 ## Questions for every lab
